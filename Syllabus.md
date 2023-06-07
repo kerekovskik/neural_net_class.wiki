@@ -4,7 +4,8 @@ Week 1: Introduction to Neural Networks
 * Introduction to Neural Networks
 * History of Neural Networks
 * [Neuron Model](Neuron-Model)
-* [Perceptrons and Neural Networks](https://www.khanacademy.org/computing/computer-science/algorithms/intro-to-neural-networks/v/perceptrons-and-neural-networks)
+* [Perceptrons and Neural Networks #1 ](Perceptrons-and-Neural-Networks-Session-%231)
+* [Perceptrons and Neural Networks #1 ](Perceptrons-and-Neural-Networks-Session-%232)
 
 Week 2: Basics of Neural Networks
 
