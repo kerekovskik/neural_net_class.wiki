@@ -26,7 +26,7 @@ It's beneficial to provide practical exercises or demonstrations to give student
 
 # Lecture 
 
-Introduction (15 minutes)
+## Introduction (15 minutes)
 
 At the core of every breakthrough in artificial intelligence is a simple, powerful idea—the artificial neuron. It's inspired by the remarkable capabilities of the human brain, more specifically, by the humble biological neuron.
 
@@ -39,7 +39,7 @@ The artificial neuron, or perceptron as it's sometimes called, is the cornerston
 Imagine an intricate orchestra, each musician representing a single neuron, and the harmonious music they produce is your brain's output. Similarly, in a neural network, each neuron contributes to the collective output, allowing the system to recognize patterns, make decisions, and even generate creative works. It's a fascinating blend of biology and computation, intertwining the complexities of life with the power of code. You can explore more about biological neurons [here](https://en.wikipedia.org/wiki/Neuron).
 
 
-Components of a Neuron Model (30 minutes)
+## Components of a Neuron Model (30 minutes)
 
 The artificial neuron, much like its biological counterpart, is a web of interconnected elements. Let's delve into the four core components: inputs, weights, bias, and the activation function.
 
@@ -54,3 +54,22 @@ Bias is an additional parameter in the neuron that enables it to fit the data be
 
 4. Activation Function:
 Finally, we have the activation function, the heart of the artificial neuron. This function decides whether a neuron should be activated or not, akin to making the final decision in our detective scenario. It takes the weighted sum of the inputs and bias, and then transforms it into the output that will either be sent to other neurons in the network or become the final output of the model. Some common examples of activation functions include the sigmoid, tanh, and ReLU (Rectified Linear Unit) functions. This function introduces non-linearity, enabling the network to solve complex problems. You can explore more about activation functions [here](https://en.wikipedia.org/wiki/Activation_function).
+
+
+## Working of a Neuron Model (30 minutes)
+
+Now that we understand the various components of an artificial neuron, let's take a look at how these parts come together to process information.
+
+First, every input is multiplied by its corresponding weight. Imagine you're an expert judge at a talent show, and the inputs are the various aspects of a performance: vocal prowess, stage presence, creativity. You'll score each aspect (input) based on its importance (weight) to the overall performance.
+
+Once each input is multiplied by its weight, we arrive at the weighted sum by adding up these products. This is akin to collating all the individual scores to form a comprehensive evaluation of the performance.
+
+Next, the bias comes into play. The bias is added to the weighted sum, effectively shifting the result based on its value. This could be likened to adjusting the final score of the performance based on an external factor, perhaps the audience's response.
+
+Finally, the result is passed through the activation function. The activation function, like the final decision on whether a performance is commendable or not, transforms the result into the output of the neuron. Depending on the function used, this could mean mapping the input to a value between 0 and 1 (sigmoid function), or simply returning the input if it's positive and zero otherwise (ReLU function).
+
+This process is how a neuron processes its inputs to produce an output, allowing the model to learn from the data and adjust its weights and bias to minimize error. With this foundation, we build complex neural networks capable of performing intricate tasks from recognizing faces to driving cars, all inspired by the workings of the human brain.
+
+If you're interested in a visual aid, this [video](https://www.youtube.com/watch?v=ZzWaow1Rvho) does a wonderful job of demonstrating the process of how neurons process information. And to dive even deeper, you might want to check out this [Wikipedia page](https://en.wikipedia.org/wiki/Artificial_neuron) on the subject.
+
+Hopefully, this discussion has provided you with a foundational understanding of the artificial neuron model in the field of artificial intelligence. We have merely scratched the surface of this fascinating domain. Much like the neurons in our own brain, there's so much more to discover, understand, and create.
