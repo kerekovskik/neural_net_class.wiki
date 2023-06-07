@@ -26,3 +26,14 @@ It's beneficial to provide practical exercises or demonstrations to give student
 
 # Lecture 
 
+Introduction (15 minutes)
+
+At the core of every breakthrough in artificial intelligence is a simple, powerful idea—the artificial neuron. It's inspired by the remarkable capabilities of the human brain, more specifically, by the humble biological neuron.
+
+So what exactly is a neuron?
+
+In the realm of biology, a neuron is a type of cell that forms the foundation of our nervous system. It's responsible for processing and transmitting information throughout the body via electrical and chemical signals. You see, our brains contain about 86 billion of these neurons, creating an intricate network that gives rise to consciousness, thought, memory, and emotion.
+
+The artificial neuron, or perceptron as it's sometimes called, is the cornerstone of neural networks in artificial intelligence. While it's a simplified model, it draws upon the principles of the biological neuron to perform complex computations.
+
+Imagine an intricate orchestra, each musician representing a single neuron, and the harmonious music they produce is your brain's output. Similarly, in a neural network, each neuron contributes to the collective output, allowing the system to recognize patterns, make decisions, and even generate creative works. It's a fascinating blend of biology and computation, intertwining the complexities of life with the power of code. You can explore more about biological neurons [here](https://en.wikipedia.org/wiki/Neuron).
