@@ -1,4 +1,4 @@
-Welcome to the neural_net_class wiki!
+Welcome to the neural_net_class wiki!  
 Week 1: Introduction to Neural Networks
 
     Introduction to Neural Networks
