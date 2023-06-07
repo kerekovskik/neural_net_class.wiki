@@ -1,10 +1,10 @@
 Welcome to the neural_net_class wiki!  
 Week 1: Introduction to Neural Networks
 
-    Introduction to Neural Networks
-    History of Neural Networks
-    [Neuron Model](wiki/Neuron-Model)
-    [Perceptrons and Neural Networks](https://www.khanacademy.org/computing/computer-science/algorithms/intro-to-neural-networks/v/perceptrons-and-neural-networks)
+* Introduction to Neural Networks
+* History of Neural Networks
+* [Neuron Model](wiki/Neuron-Model)
+* [Perceptrons and Neural Networks](https://www.khanacademy.org/computing/computer-science/algorithms/intro-to-neural-networks/v/perceptrons-and-neural-networks)
 
 Week 2: Basics of Neural Networks
 
