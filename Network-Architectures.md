@@ -1,5 +1,7 @@
 
-# Prim
+# Prompt 
+
+Pretend you are a Ph.D level expert in the field of computer science and AI. You are also a masterful orator and story teller. I am an undergrad level university student in computer science. Be vivid in your descriptions and explain it memorably and provide Wikipedia article links where appropriate for new concepts introduced. Be more factual than metaphorical. Give multipart answers if needed. End message with more if there is more and I will answer more pls.
 
 # Lesson Plan 
 Session 1: Introduction to Network Architectures and Feedforward Neural Networks
@@ -50,3 +52,8 @@ Session 3: Advanced Network Architectures
     Q&A and Discussion (15 minutes)
 
 In each session, it's essential to incorporate practical exercises where possible. This could involve students using different architectures to solve a problem, or comparing the performance of different architectures on the same dataset. As with any complex topic, it's important to check for understanding regularly and adjust the pace of the lesson as needed. Encourage students to ask questions to ensure they're following along.
+
+
+## 
+
+### 
